@@ -27,13 +27,23 @@ Most epoch converter extensions open a full browser tab — Epochsy doesn't. It'
 - **Instant** — opens in milliseconds, not seconds
 - **Lightweight** — ~11KB JavaScript bundle, vanilla JS, no frameworks
 
-## Features
+## Screenshots
 
-### Live Clock
-Real-time epoch display (seconds + milliseconds) with local and UTC time. Updates every second.
+| Convert | Live Clock |
+|:---:|:---:|
+| ![Convert](screenshots/01-convert.png) | ![Live Clock](screenshots/02-live.png) |
+
+| Bounds | Duration |
+|:---:|:---:|
+| ![Bounds](screenshots/03-bounds.png) | ![Duration](screenshots/04-duration.png) |
+
+## Features
 
 ### Convert
 Paste an epoch or date string — auto-detects seconds (10-digit), milliseconds (13-digit), or human-readable dates. Instantly shows local time, UTC, epoch seconds, and epoch milliseconds.
+
+### Live Clock
+Real-time epoch display (seconds + milliseconds) with local and UTC time. Updates every second.
 
 ### Bounds
 Pick a date and period (Day / Month / Year) to get the exact start and end timestamps. Useful for API queries, database filters, and log searches.
@@ -68,7 +78,7 @@ Then in Chrome:
 
 ### From Chrome Web Store
 
-_Coming soon._
+[Install Epochsy from the Chrome Web Store](https://chromewebstore.google.com) _(review pending)_
 
 ## Development
 

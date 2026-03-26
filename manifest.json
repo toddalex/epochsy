@@ -1,6 +1,6 @@
 {
   "manifest_version": 3,
-  "name": "Epochsy",
+  "name": "Epochsy (Epoch Converter)",
   "version": "1.0.0",
   "description": "Instant epoch converter in a popup — no new tabs, no clutter. Convert timestamps, view boundaries, and more.",
   "offline_enabled": true,
